@@ -1,0 +1,104 @@
+/* General Page Styles */
+.homepage {
+  min-height: 100vh;
+  background-color: #105a6b;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(5, 5, 31, 0.7);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nav-links li:hover {
+  color: #4dabf7;
+}
+
+/* Hero Section */
+.hero {
+  flex-grow: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #d5be29;
+  margin-bottom: 50px;
+}
+
+.hero-subtitle span {
+  color: #ffffff;
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 14px 40px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.book {
+  background: linear-gradient(to right, #ff4d6d, #ffb347);
+}
+
+.driver {
+  background: linear-gradient(to right, #009ffd, #2a2a72);
+}
+
+.admin {
+  background: linear-gradient(to right, #8e2de2, #4a00e0);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
